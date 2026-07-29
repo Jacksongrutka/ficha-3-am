@@ -1,7 +1,7 @@
 {
   "configVersion": 1,
-  "timestamp": 1785302734242,
-  "index": "/index.html",
+  "timestamp": 1785303647736,
+  "index": "/ficha-3-am/index.html",
   "assetGroups": [
     {
       "name": "app",
@@ -11,12 +11,12 @@
         "ignoreVary": true
       },
       "urls": [
-        "/favicon.ico",
-        "/index.html",
-        "/main-JY2ONNKM.js",
-        "/manifest.webmanifest",
-        "/polyfills-5CFQRCPP.js",
-        "/styles-EVDPSBFN.css"
+        "/ficha-3-am/favicon.ico",
+        "/ficha-3-am/index.html",
+        "/ficha-3-am/main-JY2ONNKM.js",
+        "/ficha-3-am/manifest.webmanifest",
+        "/ficha-3-am/polyfills-5CFQRCPP.js",
+        "/ficha-3-am/styles-EVDPSBFN.css"
       ],
       "patterns": []
     },
@@ -28,38 +28,38 @@
         "ignoreVary": true
       },
       "urls": [
-        "/assets/textures/3AmFundo.png",
-        "/icons/icon-128x128.png",
-        "/icons/icon-144x144.png",
-        "/icons/icon-152x152.png",
-        "/icons/icon-192x192.png",
-        "/icons/icon-384x384.png",
-        "/icons/icon-512x512.png",
-        "/icons/icon-72x72.png",
-        "/icons/icon-96x96.png",
-        "/media/3AmFundo-KAFFMPFL.png"
+        "/ficha-3-am/assets/textures/3AmFundo.png",
+        "/ficha-3-am/icons/icon-128x128.png",
+        "/ficha-3-am/icons/icon-144x144.png",
+        "/ficha-3-am/icons/icon-152x152.png",
+        "/ficha-3-am/icons/icon-192x192.png",
+        "/ficha-3-am/icons/icon-384x384.png",
+        "/ficha-3-am/icons/icon-512x512.png",
+        "/ficha-3-am/icons/icon-72x72.png",
+        "/ficha-3-am/icons/icon-96x96.png",
+        "/ficha-3-am/media/3AmFundo-KAFFMPFL.png"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
-    "/assets/textures/3AmFundo.png": "ce9b0b102939b06be1e08fca4d1566b4574bf530",
-    "/favicon.ico": "0900b08b5f1e6ce509501bbd9498042b7ebc743c",
-    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
-    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
-    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
-    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
-    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
-    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
-    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
-    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/index.html": "ca9cf0fe63e19dc487f9ccf065fdfb2203062aa1",
-    "/main-JY2ONNKM.js": "52f88b43a189fb5a10cdc8a3818990ffc13071c3",
-    "/manifest.webmanifest": "f5fe8491e1d33742822fdb80e8e2036c6f40d10a",
-    "/media/3AmFundo-KAFFMPFL.png": "ce9b0b102939b06be1e08fca4d1566b4574bf530",
-    "/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
-    "/styles-EVDPSBFN.css": "657ac19cabc694df4cb2a3a764b3ee07e0a28e96"
+    "/ficha-3-am/assets/textures/3AmFundo.png": "ce9b0b102939b06be1e08fca4d1566b4574bf530",
+    "/ficha-3-am/favicon.ico": "0900b08b5f1e6ce509501bbd9498042b7ebc743c",
+    "/ficha-3-am/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/ficha-3-am/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/ficha-3-am/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/ficha-3-am/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/ficha-3-am/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/ficha-3-am/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/ficha-3-am/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/ficha-3-am/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/ficha-3-am/index.html": "345d6cda267dc98c8d2a0451588e4051cd4795ab",
+    "/ficha-3-am/main-JY2ONNKM.js": "52f88b43a189fb5a10cdc8a3818990ffc13071c3",
+    "/ficha-3-am/manifest.webmanifest": "f5fe8491e1d33742822fdb80e8e2036c6f40d10a",
+    "/ficha-3-am/media/3AmFundo-KAFFMPFL.png": "ce9b0b102939b06be1e08fca4d1566b4574bf530",
+    "/ficha-3-am/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/ficha-3-am/styles-EVDPSBFN.css": "657ac19cabc694df4cb2a3a764b3ee07e0a28e96"
   },
   "navigationUrls": [
     {
