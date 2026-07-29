@@ -1,0 +1,39 @@
+<form [formGroup]="form">
+<div class="background-page" formGroupName="background">
+  <h2>Background</h2>
+
+  <div class="section aparencia" formGroupName="aparencia">
+    <h3>Aparência</h3>
+    <div class="aparenciaContainer">
+      <div class="aparenciaSimplesContainer">
+        <label>
+          Idade
+          <input type="number" formControlName="idade" />
+        </label>
+        <label>
+          Sexo
+          <input type="text" formControlName="sexo" />
+        </label>
+        
+      </div>
+
+      <div class="aparenciaGeralContainer">
+        <label>
+          Aparência geral
+          <textarea formControlName="aparenciaGeral"></textarea>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <label class="field">
+    História
+    <textarea formControlName="historia" ></textarea>
+  </label>
+
+  <label class="field">
+    Traumas
+    <textarea formControlName="traumas" ></textarea>
+  </label>
+</div>
+</form>

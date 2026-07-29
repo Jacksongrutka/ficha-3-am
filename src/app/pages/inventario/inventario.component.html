@@ -1,0 +1,44 @@
+<form [formGroup]="form">
+  <div class="inventario-page" formGroupName="inventario">
+    <h2>Inventário</h2>
+
+    <label class="field">
+      Dinheiro
+      <input type="number" formControlName="dinheiro" />
+    </label>
+    <label class="field">
+      Pontos do Thanatos
+      <input type="number" formControlName="pontosThanatos">
+    </label>
+
+    <div class="itens" formArrayName="item">
+      <div class="sectionTitle">
+        <h3>Itens</h3>
+        <button type="button" (click)="adicionarItem()">Adicionar Item</button>
+      </div>
+      <div class="item" *ngFor="let p of itens.controls; let i = index" [formGroupName]="i">
+        <div class="row">
+          <div class="itemNomeQuantidadeContainer">
+            <label>
+            Nome
+            <input type="text" formControlName="nome" />
+            </label>
+            <label>
+              Quantidade
+              <input type="number" formControlName="quantidade" />
+            </label>
+          </div>
+          
+          <label class="textareaContainer">
+            Descrição
+            <textarea formControlName="descricao"></textarea>
+          </label>
+          <div class="deleteButtonContainer">
+            <app-delete-button (clicked)="removerItem(itens, i)"></app-delete-button>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</form>

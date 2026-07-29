@@ -1,0 +1,24 @@
+<div class="headerContainer">
+    <div class="spaceContainer"></div>
+    <div class="titleContainer">
+        <h1>3 AM</h1>
+    </div>
+    <div class="buttonsContainer">
+        <button type="button" (click)="novaFicha()">Nova ficha</button>
+        <button type="button" (click)="importarFicha()">Carregar</button>
+        <button type="button" (click)="baixarFicha()">baixar</button>
+    </div>
+    
+</div>
+<div class="fichaContainer">
+    <aside class="menu">
+        <a routerLink="personagem">Personagem</a>
+        <a routerLink="habilidades">Habilidades</a>
+        <a routerLink="inventario">Inventario</a>
+        <a routerLink="background">Background</a>
+        <a routerLink="notas">Notas</a>
+    </aside>
+    <section class="conteudo">
+        <router-outlet></router-outlet>
+    </section>
+</div>

@@ -1,0 +1,101 @@
+<form [formGroup]="form">
+  <div class="habilidades-page" formGroupName="habilidades">
+    <div class="habilidadesTitle">
+      <h2>Habilidades</h2>
+    </div>
+
+    <div formArrayName="poderes" class="section poderes">
+      <div class="sectionTitle">
+        <h3>Poderes</h3>
+        <button type="button" (click)="adicionarPoder()">Adicionar Poder</button>
+      </div>
+
+      <div class="item" *ngFor="let p of poderes.controls; let i = index" [formGroupName]="i">
+        <div class="itemNomeCustoContainer">
+          <label>
+            Nome
+            <input type="text" formControlName="nome" />
+          </label>
+
+          <label>
+            fonte
+            <input type="text" formControlName="fonte" />
+          </label>
+
+          <label>
+            Custo
+            <input type="number" formControlName="custo" />
+          </label>
+        </div>
+
+        <label class="full">
+          Descrição
+          <textarea formControlName="descricao"></textarea>
+        </label>
+        <div class="deleteButtonContainer">
+          <app-delete-button (clicked)="removerItem(poderes, i)"></app-delete-button>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="section rituais" formArrayName="rituais">
+      <div class="sectionTitle">
+        <h3>Rituais & Magias</h3>
+        <button type="button" (click)="adicionarRitual()">Adicionar Ritual</button>
+      </div>
+
+      <div class="item" *ngFor="let p of rituais.controls; let i = index" [formGroupName]="i">
+        <div class="itemNomeCustoContainer">
+          <label>
+            Nome
+            <input type="text" formControlName="nome" />
+          </label>
+
+          <label>
+            Custo
+            <input type="number" formControlName="custo" />
+          </label>
+
+          <label>
+            Componentes
+            <input type="text" formControlName="componentes" />
+          </label>
+        </div>
+
+        <label class="full">
+          Descrição
+          <textarea formControlName="descricao"></textarea>
+        </label>
+        <div class="deleteButtonContainer">
+           <app-delete-button (clicked)="removerItem(rituais, i)"></app-delete-button>
+        </div>
+       
+      </div>
+    </div>
+    <div formArrayName="tracos">
+      <div class="sectionTitle">
+        <h3>Traços</h3>
+        <button type="button" (click)="adicionarTraco()">Adicionar traço</button>
+      </div>
+
+      <div class="item" *ngFor="let p of tracos.controls; let i = index" [formGroupName]="i">
+        <div class="itemNomeCustoContainer">
+          <label>
+            Nome
+            <input type="text" formControlName="nome" />
+          </label>
+        </div>
+
+        <label class="full">
+          Descrição
+          <textarea formControlName="descricao"></textarea>
+        </label>
+        <div class="deleteButtonContainer">
+           <app-delete-button (clicked)="removerItem(tracos, i)"></app-delete-button>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+</form>

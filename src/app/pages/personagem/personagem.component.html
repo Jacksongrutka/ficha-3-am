@@ -1,0 +1,182 @@
+<form [formGroup]="form">
+  <div class="personagem" formGroupName="personagem">
+    <div class="informacaoPersonagem" formGroupName="informacaoPersonagem">
+      <div class="informacaoPersonagemTitleContainer">
+        <h2>Informações do Personagem</h2>
+      </div>
+      <div class="informacaoBasicaContainer">
+        <label>
+          Nome
+          <input formControlName="nome" type="text" />
+        </label>
+
+        <label>
+          elemento
+          <input formControlName="elemento" type="text" />
+        </label>
+
+        <label>
+          caminho
+          <input formControlName="caminho" type="text" />
+        </label>
+
+      </div>
+    </div>
+
+    <div class="atributos" formGroupName="atributos">
+      <div class="atributosTitleContainer">
+        <h2>Atributos</h2>
+      </div>
+      <div class="atributosValoresContainer">
+        <label>
+          Força
+          <input formControlName="forca" type="number" />
+        </label>
+
+        <label>
+          Destreza
+          <input formControlName="destreza" type="number" />
+        </label>
+
+        <label>
+          Constituição
+          <input formControlName="constituicao" type="number" />
+        </label>
+
+        <label>
+          Tamanho
+          <input formControlName="tamanho" type="number" />
+        </label>
+
+        <label>
+          Inteligência
+          <input formControlName="inteligencia" type="number" />
+        </label>
+
+        <label>
+          Educaçao
+          <input formControlName="educacao" type="number" />
+        </label>
+
+        <label>
+          Aparência
+          <input formControlName="aparencia" type="number" />
+        </label>
+
+        <label>
+          Poder
+          <input formControlName="poder" type="number" />
+        </label>
+      </div>
+      
+    </div>
+
+    <div class="status" formGroupName="status">
+      <div class="statusTitleContainer">
+        <h2>Status</h2>
+      </div>
+      
+      <div class="statusValoresContainer">
+        <div class="statusUnicoValorContainer">
+          <label>
+            Vida Atual
+            <input formControlName="vidaAtual" type="number" />
+          </label>
+          <label>
+            Vida Max
+            <input formControlName="vidaMax" type="number" />
+          </label>
+          <label class="lesaoGraveContainer">
+            Lesão
+            <input class="lesaoGraveInput" formControlName="lesaoGrave" type="checkbox"/>
+          </label>
+        </div>
+
+        <div class="statusUnicoValorContainer">
+          <label>
+            Energia Atual
+            <input formControlName="energiaAtual" type="number" />
+          </label>
+          <label>
+            Energia Max
+            <input formControlName="energiaMax" type="number" />
+          </label>
+        </div>
+
+        <div class="statusUnicoValorContainer">
+          <label>
+            Sanidade Atual
+            <input formControlName="sanidadeAtual" type="number" />
+          </label>
+          <label>
+            Sanidade Max
+            <input formControlName="sanidadeMax" type="number" />
+          </label>
+        </div>
+        <div class="statusUnicoValorContainer">
+          <label>
+            Mana atual
+            <input formControlName="manaAtual" type="number" />
+          </label>
+          <label>
+            Mana max
+            <input formControlName="manaMax" type="number" />
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="pericias">
+      <div class="periciasTitle">
+        <h3>Perícias</h3>
+        <button type="button" (click)="adicionarPericia()" >Adicionar Perícia</button>
+      </div>
+      <div class="periciasContainer" formArrayName="pericias">
+        <div class="periciaUnicaContainer" *ngFor="let p of pericias.controls; let i = index" [formGroupName]="i">
+          <div class="nomePericia">
+            <input placeholder="Nome da pericia" formControlName="periciaNome" type="text">
+          </div>
+          <label>
+            <input class="inputNumber" formControlName="periciaValor" type="number">
+          </label>
+          <app-delete-button (clicked)="removerItem(pericias, i)"></app-delete-button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ataques" formArrayName="ataques">
+      <div class="ataquesContainerTitle">
+        <h2>Ataques</h2>
+        <button type="button" (click)="adicionarAtaques()">Adicionar Ataque</button>
+      </div>
+
+      <div class="ataque" *ngFor="let p of ataques.controls; let i = index" [formGroupName]="i">
+        <label>
+          Nome
+          <input formControlName="ataqueNome" type="text" />
+        </label>
+        <label>
+          Perícia
+          <input formControlName="ataquePericiaUsada" type="text" />
+        </label>
+        <label>
+          Dano
+          <input formControlName="ataqueDano" type="text" />
+        </label>
+        <label>
+          Tipo
+          <input formControlName="tipoDano" type="text" />
+        </label>
+        <label>
+          Efeito
+          <input formControlName="ataqueEfeito" type="text" />
+        </label>
+        <label>
+          Munição
+          <input formControlName="ataqueMunicao" type="text" />
+        </label>
+        <app-delete-button (clicked)="removerItem(ataques, i)"></app-delete-button>
+      </div>
+    </div>
+  </div>
+</form>
